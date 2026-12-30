@@ -1,0 +1,9 @@
+{
+    "name": "automatio/freescout-automatio",
+    "description": "FreeScout module: ask an AI agent to look something up on the web, next to the conversation, and keep the answer as a note",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://automatio.ai",
+    "authors": [{ "name": "Automatio", "email": "support@automatio.ai", "homepage": "https://automatio.ai" }],
+    "autoload": { "psr-4": { "Modules\\AutomatioResearch\\": "" } }
+}
